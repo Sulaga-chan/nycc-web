@@ -10,6 +10,7 @@ export const MUSICIANS = [
       { name: 'Connor Madsen', instrument: 'Violin/Viola', photo: '/img/musicians/connor.jpg' },
       { name: 'Olive Fretts Howard', instrument: 'Viola', photo: '/img/musicians/olive.jpg' },
       { name: 'Juewen Zhang', instrument: 'Cello', photo: '/img/musicians/juewen-zhang.jpg' },
+      { name: 'Jillian Emerson', instrument: 'Cello', photo: '/img/musicians/jillian-emerson.jpg' },
     ],
   },
   {
